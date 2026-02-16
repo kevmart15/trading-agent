@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+	--bg-primary: #0f1117;
+	--bg-secondary: #1a1d29;
+	--bg-card: #1e2130;
+	--text-primary: #e0e0e0;
+	--text-secondary: #8b8fa3;
+	--green: #26a69a;
+	--red: #ef5350;
+	--blue: #42a5f5;
+	--yellow: #ffd54f;
+}
+
+body {
+	background-color: var(--bg-primary);
+	color: var(--text-primary);
+	font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+	margin: 0;
+}
